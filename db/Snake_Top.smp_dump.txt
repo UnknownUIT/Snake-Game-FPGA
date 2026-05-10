@@ -1,0 +1,7 @@
+
+State Machine - |Snake_Top|cur_dir
+Name cur_dir.10000 cur_dir.01000 cur_dir.00100 cur_dir.00010 
+cur_dir.10000 0 0 0 0 
+cur_dir.00100 1 0 1 0 
+cur_dir.01000 1 1 0 0 
+cur_dir.00010 1 0 0 1 

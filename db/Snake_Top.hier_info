@@ -1,0 +1,38 @@
+|Keyboard_Controller
+ps2_clk => key_val[0].CLK
+ps2_clk => key_val[1].CLK
+ps2_clk => key_val[2].CLK
+ps2_clk => key_val[3].CLK
+ps2_clk => key_val[4].CLK
+ps2_clk => key_val[5].CLK
+ps2_clk => key_val[6].CLK
+ps2_clk => key_val[7].CLK
+ps2_clk => key_break.CLK
+ps2_clk => bit_count[0].CLK
+ps2_clk => bit_count[1].CLK
+ps2_clk => bit_count[2].CLK
+ps2_clk => bit_count[3].CLK
+ps2_clk => shift_reg[1].CLK
+ps2_clk => shift_reg[2].CLK
+ps2_clk => shift_reg[3].CLK
+ps2_clk => shift_reg[4].CLK
+ps2_clk => shift_reg[5].CLK
+ps2_clk => shift_reg[6].CLK
+ps2_clk => shift_reg[7].CLK
+ps2_clk => shift_reg[8].CLK
+ps2_data => shift_reg[1].DATAIN
+ps2_data => shift_reg[2].DATAIN
+ps2_data => shift_reg[3].DATAIN
+ps2_data => shift_reg[4].DATAIN
+ps2_data => shift_reg[5].DATAIN
+ps2_data => shift_reg[6].DATAIN
+ps2_data => shift_reg[7].DATAIN
+ps2_data => shift_reg[8].DATAIN
+direction[0] <= <GND>
+direction[1] <= direction[1]$latch.DB_MAX_OUTPUT_PORT_TYPE
+direction[2] <= direction[2]$latch.DB_MAX_OUTPUT_PORT_TYPE
+direction[3] <= direction[3]$latch.DB_MAX_OUTPUT_PORT_TYPE
+direction[4] <= direction[4]$latch.DB_MAX_OUTPUT_PORT_TYPE
+reset_cmd <= reset_cmd$latch.DB_MAX_OUTPUT_PORT_TYPE
+
+

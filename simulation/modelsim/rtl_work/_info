@@ -1,0 +1,173 @@
+m255
+K3
+13
+cModel Technology
+Z0 dE:\CE213\Project_Final\simulation\modelsim
+vGame_Clock
+I9259EXYaDe<DT;R?R3bka2
+VJD9m:CSMJY5LTR:FUT_T30
+Z1 dE:\CE213\Project_Final\simulation\modelsim
+w1764734071
+8E:/CE213/Project_Final/Game_Clock.v
+FE:/CE213/Project_Final/Game_Clock.v
+L0 1
+Z2 OV;L;10.1d;51
+r1
+31
+Z3 o-vlog01compat -work work -O0
+Z4 !s92 -vlog01compat -work work +incdir+E:/CE213/Project_Final -O0
+n@game_@clock
+!i10b 1
+!s100 WZZC@f0CamFYdJzeRgn5J1
+!s85 0
+!s108 1764816543.896000
+!s107 E:/CE213/Project_Final/Game_Clock.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/CE213/Project_Final|E:/CE213/Project_Final/Game_Clock.v|
+!s101 -O0
+vGameOver_Display
+IalWnz?OFn6i?CQKi]SOzN1
+V6f400o98564;=f<LWO4U43
+R1
+w1764737556
+8E:/CE213/Project_Final/GameOver_Display.v
+FE:/CE213/Project_Final/GameOver_Display.v
+L0 1
+R2
+r1
+31
+R3
+R4
+n@game@over_@display
+!i10b 1
+!s100 `J[_l[m[:98cN13j4U2dG2
+!s85 0
+!s108 1764816544.194000
+!s107 E:/CE213/Project_Final/GameOver_Display.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/CE213/Project_Final|E:/CE213/Project_Final/GameOver_Display.v|
+!s101 -O0
+vHex_Decoder
+I8ThWC6SN?YGDl=gz?lVNU3
+V]KA__begD<Qa`NXBD`HNU2
+R1
+w1764688082
+8E:/CE213/Project_Final/Hex_Decoder.v
+FE:/CE213/Project_Final/Hex_Decoder.v
+L0 1
+R2
+r1
+31
+R3
+R4
+n@hex_@decoder
+!i10b 1
+!s100 L]=K4HHc:_^dzJ@YNY0HE1
+!s85 0
+!s108 1764816544.099000
+!s107 E:/CE213/Project_Final/Hex_Decoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/CE213/Project_Final|E:/CE213/Project_Final/Hex_Decoder.v|
+!s101 -O0
+vKeyboard_Controller
+Io`fCoN@83[;:;ak9nl2@B1
+VSAFKoIWP>Bm=BUSP=QRna1
+R1
+w1764687847
+8E:/CE213/Project_Final/Keyboard_Controller.v
+FE:/CE213/Project_Final/Keyboard_Controller.v
+L0 1
+R2
+r1
+31
+R3
+R4
+n@keyboard_@controller
+!i10b 1
+!s100 Vnn`FRRVR_8<d[V<GNj843
+!s85 0
+!s108 1764816544.004000
+!s107 E:/CE213/Project_Final/Keyboard_Controller.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/CE213/Project_Final|E:/CE213/Project_Final/Keyboard_Controller.v|
+!s101 -O0
+vRandom_Generator
+I9KIoOg7X6L4A__PeVP9i;3
+Vc7C:D1FKMA2CT=C3=ND`S1
+R1
+w1764723392
+8E:/CE213/Project_Final/Random_Generator.v
+FE:/CE213/Project_Final/Random_Generator.v
+L0 1
+R2
+r1
+31
+R3
+R4
+n@random_@generator
+!i10b 1
+!s100 iHU]N1cR=1g8AET`gG9h03
+!s85 0
+!s108 1764816543.956000
+!s107 E:/CE213/Project_Final/Random_Generator.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/CE213/Project_Final|E:/CE213/Project_Final/Random_Generator.v|
+!s101 -O0
+vSnake_Top
+I@Elo]ScR7WHilzkB?h=?E3
+VGfUCWm;3?[;GENbR;CGY;0
+R1
+w1764816380
+8E:/CE213/Project_Final/Snake_Top.v
+FE:/CE213/Project_Final/Snake_Top.v
+L0 1
+R2
+r1
+31
+R3
+n@snake_@top
+R4
+!i10b 1
+!s100 iXZGUKT;I;WXzSRFES<^z3
+!s85 0
+!s108 1764816543.751000
+!s107 E:/CE213/Project_Final/Snake_Top.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/CE213/Project_Final|E:/CE213/Project_Final/Snake_Top.v|
+!s101 -O0
+vtb_Snake
+!i10b 1
+!s100 Soz>IIT<k0WM<Tlg]>C_03
+Ijd[OVKYWkH2Nb<3MkQ[k^2
+V2h90_]@4MMnFbD]E3fV9]0
+R1
+w1764779501
+8E:/CE213/Project_Final/tb_Snake.v
+FE:/CE213/Project_Final/tb_Snake.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1764816544.295000
+!s107 E:/CE213/Project_Final/tb_Snake.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/CE213/Project_Final|E:/CE213/Project_Final/tb_Snake.v|
+!s101 -O0
+R3
+R4
+ntb_@snake
+vVGA_Controller
+IA9OBdzNLQca<LY1L:>c]Z0
+Vi=bj=f55I=gS7Mhn`UNWb2
+R1
+w1764723703
+8E:/CE213/Project_Final/VGA_Controller.v
+FE:/CE213/Project_Final/VGA_Controller.v
+L0 1
+R2
+r1
+31
+R3
+R4
+n@v@g@a_@controller
+!i10b 1
+!s100 6LoJ:=mi1j:e`bJ<VPl:`1
+!s85 0
+!s108 1764816543.814000
+!s107 E:/CE213/Project_Final/VGA_Controller.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+E:/CE213/Project_Final|E:/CE213/Project_Final/VGA_Controller.v|
+!s101 -O0

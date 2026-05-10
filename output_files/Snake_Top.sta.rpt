@@ -1,0 +1,1421 @@
+TimeQuest Timing Analyzer report for Snake_Top
+Thu Dec 04 10:00:22 2025
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Slow Model Fmax Summary
+  6. Slow Model Setup Summary
+  7. Slow Model Hold Summary
+  8. Slow Model Recovery Summary
+  9. Slow Model Removal Summary
+ 10. Slow Model Minimum Pulse Width Summary
+ 11. Slow Model Setup: 'ps2_clk'
+ 12. Slow Model Setup: 'key_val[0]'
+ 13. Slow Model Hold: 'key_val[0]'
+ 14. Slow Model Hold: 'ps2_clk'
+ 15. Slow Model Minimum Pulse Width: 'ps2_clk'
+ 16. Slow Model Minimum Pulse Width: 'key_val[0]'
+ 17. Setup Times
+ 18. Hold Times
+ 19. Clock to Output Times
+ 20. Minimum Clock to Output Times
+ 21. Fast Model Setup Summary
+ 22. Fast Model Hold Summary
+ 23. Fast Model Recovery Summary
+ 24. Fast Model Removal Summary
+ 25. Fast Model Minimum Pulse Width Summary
+ 26. Fast Model Setup: 'ps2_clk'
+ 27. Fast Model Setup: 'key_val[0]'
+ 28. Fast Model Hold: 'key_val[0]'
+ 29. Fast Model Hold: 'ps2_clk'
+ 30. Fast Model Minimum Pulse Width: 'ps2_clk'
+ 31. Fast Model Minimum Pulse Width: 'key_val[0]'
+ 32. Setup Times
+ 33. Hold Times
+ 34. Clock to Output Times
+ 35. Minimum Clock to Output Times
+ 36. Multicorner Timing Analysis Summary
+ 37. Setup Times
+ 38. Hold Times
+ 39. Clock to Output Times
+ 40. Minimum Clock to Output Times
+ 41. Setup Transfers
+ 42. Hold Transfers
+ 43. Report TCCS
+ 44. Report RSKM
+ 45. Unconstrained Paths
+ 46. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++----------------------------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                                      ;
++--------------------+-------------------------------------------------------------------+
+; Quartus II Version ; Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition ;
+; Revision Name      ; Snake_Top                                                         ;
+; Device Family      ; Cyclone II                                                        ;
+; Device Name        ; EP2C35F672C6                                                      ;
+; Timing Models      ; Final                                                             ;
+; Delay Model        ; Combined                                                          ;
+; Rise/Fall Delays   ; Unavailable                                                       ;
++--------------------+-------------------------------------------------------------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 12     ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                                 ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+----------------+
+; Clock Name ; Type ; Period ; Frequency  ; Rise  ; Fall  ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets        ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+----------------+
+; key_val[0] ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { key_val[0] } ;
+; ps2_clk    ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { ps2_clk }    ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+----------------+
+
+
++---------------------------------------------------------------------+
+; Slow Model Fmax Summary                                             ;
++------------+-----------------+------------+-------------------------+
+; Fmax       ; Restricted Fmax ; Clock Name ; Note                    ;
++------------+-----------------+------------+-------------------------+
+; INF MHz    ; 165.78 MHz      ; key_val[0] ; limit due to hold check ;
+; 303.03 MHz ; 303.03 MHz      ; ps2_clk    ;                         ;
++------------+-----------------+------------+-------------------------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++-------------------------------------+
+; Slow Model Setup Summary            ;
++------------+--------+---------------+
+; Clock      ; Slack  ; End Point TNS ;
++------------+--------+---------------+
+; ps2_clk    ; -2.300 ; -32.693       ;
+; key_val[0] ; -1.828 ; -4.679        ;
++------------+--------+---------------+
+
+
++-------------------------------------+
+; Slow Model Hold Summary             ;
++------------+--------+---------------+
+; Clock      ; Slack  ; End Point TNS ;
++------------+--------+---------------+
+; key_val[0] ; -3.016 ; -14.209       ;
+; ps2_clk    ; 0.391  ; 0.000         ;
++------------+--------+---------------+
+
+
+-------------------------------
+; Slow Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Slow Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
++----------------------------------------+
+; Slow Model Minimum Pulse Width Summary ;
++------------+--------+------------------+
+; Clock      ; Slack  ; End Point TNS    ;
++------------+--------+------------------+
+; ps2_clk    ; -1.380 ; -22.380          ;
+; key_val[0] ; 0.183  ; 0.000            ;
++------------+--------+------------------+
+
+
++------------------------------------------------------------------------------------------------------------+
+; Slow Model Setup: 'ps2_clk'                                                                                ;
++--------+--------------+--------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node    ; To Node      ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+--------------+--------------+--------------+-------------+--------------+------------+------------+
+; -2.300 ; shift_reg[3] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.751      ;
+; -2.300 ; shift_reg[3] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.751      ;
+; -2.300 ; shift_reg[3] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.751      ;
+; -2.300 ; shift_reg[3] ; key_val[7]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.751      ;
+; -2.300 ; shift_reg[3] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.751      ;
+; -2.300 ; shift_reg[3] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.751      ;
+; -2.300 ; shift_reg[3] ; key_val[6]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.751      ;
+; -2.257 ; shift_reg[1] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.708      ;
+; -2.257 ; shift_reg[1] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.708      ;
+; -2.257 ; shift_reg[1] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.708      ;
+; -2.257 ; shift_reg[1] ; key_val[7]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.708      ;
+; -2.257 ; shift_reg[1] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.708      ;
+; -2.257 ; shift_reg[1] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.708      ;
+; -2.257 ; shift_reg[1] ; key_val[6]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.708      ;
+; -2.162 ; shift_reg[2] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.613      ;
+; -2.162 ; shift_reg[2] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.613      ;
+; -2.162 ; shift_reg[2] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.613      ;
+; -2.162 ; shift_reg[2] ; key_val[7]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.613      ;
+; -2.162 ; shift_reg[2] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.613      ;
+; -2.162 ; shift_reg[2] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.613      ;
+; -2.162 ; shift_reg[2] ; key_val[6]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.613      ;
+; -2.132 ; bit_count[1] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.586      ;
+; -2.132 ; bit_count[1] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.586      ;
+; -2.132 ; bit_count[1] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.586      ;
+; -2.132 ; bit_count[1] ; key_val[7]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.586      ;
+; -2.132 ; bit_count[1] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.586      ;
+; -2.132 ; bit_count[1] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.586      ;
+; -2.132 ; bit_count[1] ; key_val[6]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.586      ;
+; -2.115 ; bit_count[0] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.569      ;
+; -2.115 ; bit_count[0] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.569      ;
+; -2.115 ; bit_count[0] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.569      ;
+; -2.115 ; bit_count[0] ; key_val[7]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.569      ;
+; -2.115 ; bit_count[0] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.569      ;
+; -2.115 ; bit_count[0] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.569      ;
+; -2.115 ; bit_count[0] ; key_val[6]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.569      ;
+; -2.080 ; bit_count[2] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.534      ;
+; -2.080 ; bit_count[2] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.534      ;
+; -2.080 ; bit_count[2] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.534      ;
+; -2.080 ; bit_count[2] ; key_val[7]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.534      ;
+; -2.080 ; bit_count[2] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.534      ;
+; -2.080 ; bit_count[2] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.534      ;
+; -2.080 ; bit_count[2] ; key_val[6]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.534      ;
+; -2.077 ; key_break    ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.528      ;
+; -2.077 ; key_break    ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.528      ;
+; -2.077 ; key_break    ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.528      ;
+; -2.077 ; key_break    ; key_val[7]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.528      ;
+; -2.077 ; key_break    ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.528      ;
+; -2.077 ; key_break    ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.528      ;
+; -2.077 ; key_break    ; key_val[6]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.528      ;
+; -2.031 ; shift_reg[4] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.482      ;
+; -2.031 ; shift_reg[4] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.482      ;
+; -2.031 ; shift_reg[4] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.482      ;
+; -2.031 ; shift_reg[4] ; key_val[7]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.482      ;
+; -2.031 ; shift_reg[4] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.482      ;
+; -2.031 ; shift_reg[4] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.482      ;
+; -2.031 ; shift_reg[4] ; key_val[6]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.482      ;
+; -2.000 ; shift_reg[6] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.451      ;
+; -2.000 ; shift_reg[6] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.451      ;
+; -2.000 ; shift_reg[6] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.451      ;
+; -2.000 ; shift_reg[6] ; key_val[7]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.451      ;
+; -2.000 ; shift_reg[6] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.451      ;
+; -2.000 ; shift_reg[6] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.451      ;
+; -2.000 ; shift_reg[6] ; key_val[6]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.451      ;
+; -1.979 ; bit_count[3] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.433      ;
+; -1.979 ; bit_count[3] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.433      ;
+; -1.979 ; bit_count[3] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.433      ;
+; -1.979 ; bit_count[3] ; key_val[7]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.433      ;
+; -1.979 ; bit_count[3] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.433      ;
+; -1.979 ; bit_count[3] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.433      ;
+; -1.979 ; bit_count[3] ; key_val[6]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.582     ; 2.433      ;
+; -1.972 ; shift_reg[5] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.423      ;
+; -1.972 ; shift_reg[5] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.423      ;
+; -1.972 ; shift_reg[5] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.423      ;
+; -1.972 ; shift_reg[5] ; key_val[7]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.423      ;
+; -1.972 ; shift_reg[5] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.423      ;
+; -1.972 ; shift_reg[5] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.423      ;
+; -1.972 ; shift_reg[5] ; key_val[6]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.423      ;
+; -1.853 ; shift_reg[8] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.304      ;
+; -1.853 ; shift_reg[8] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.304      ;
+; -1.853 ; shift_reg[8] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.304      ;
+; -1.853 ; shift_reg[8] ; key_val[7]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.304      ;
+; -1.853 ; shift_reg[8] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.304      ;
+; -1.853 ; shift_reg[8] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.304      ;
+; -1.853 ; shift_reg[8] ; key_val[6]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.304      ;
+; -1.720 ; shift_reg[7] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.171      ;
+; -1.720 ; shift_reg[7] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.171      ;
+; -1.720 ; shift_reg[7] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.171      ;
+; -1.720 ; shift_reg[7] ; key_val[7]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.171      ;
+; -1.720 ; shift_reg[7] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.171      ;
+; -1.720 ; shift_reg[7] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.171      ;
+; -1.720 ; shift_reg[7] ; key_val[6]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.585     ; 2.171      ;
+; -1.715 ; shift_reg[3] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.001     ; 2.750      ;
+; -1.672 ; shift_reg[1] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.001     ; 2.707      ;
+; -1.577 ; shift_reg[2] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.001     ; 2.612      ;
+; -1.576 ; bit_count[2] ; shift_reg[2] ; ps2_clk      ; ps2_clk     ; 1.000        ; 0.003      ; 2.615      ;
+; -1.566 ; bit_count[2] ; shift_reg[6] ; ps2_clk      ; ps2_clk     ; 1.000        ; 0.003      ; 2.605      ;
+; -1.547 ; bit_count[1] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 1.000        ; 0.002      ; 2.585      ;
+; -1.530 ; bit_count[0] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 1.000        ; 0.002      ; 2.568      ;
+; -1.495 ; bit_count[2] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 1.000        ; 0.002      ; 2.533      ;
+; -1.492 ; key_break    ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.001     ; 2.527      ;
++--------+--------------+--------------+--------------+-------------+--------------+------------+------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Slow Model Setup: 'key_val[0]'                                                                                 ;
++--------+------------+--------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node  ; To Node            ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------+--------------------+--------------+-------------+--------------+------------+------------+
+; -1.828 ; key_val[1] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; 0.500        ; 1.871      ; 2.135      ;
+; -1.694 ; key_val[7] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; 0.500        ; 1.871      ; 2.001      ;
+; -1.539 ; key_val[2] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; 0.500        ; 1.871      ; 1.846      ;
+; -1.483 ; key_val[5] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; 0.500        ; 1.871      ; 1.790      ;
+; -1.377 ; key_val[4] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; 0.500        ; 1.871      ; 1.684      ;
+; -1.259 ; key_val[3] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; 0.500        ; 1.871      ; 1.566      ;
+; -1.075 ; key_val[6] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; 0.500        ; 1.871      ; 1.382      ;
+; -0.828 ; key_val[1] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.845      ; 2.144      ;
+; -0.792 ; key_val[7] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.874      ; 2.179      ;
+; -0.778 ; key_val[2] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.873      ; 1.951      ;
+; -0.751 ; key_val[1] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.873      ; 1.924      ;
+; -0.701 ; key_val[7] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.845      ; 2.017      ;
+; -0.596 ; key_val[1] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.874      ; 1.983      ;
+; -0.582 ; key_val[7] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.873      ; 1.755      ;
+; -0.581 ; key_val[5] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.874      ; 1.968      ;
+; -0.539 ; key_val[2] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.845      ; 1.855      ;
+; -0.511 ; key_val[3] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.873      ; 1.684      ;
+; -0.490 ; key_val[5] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.845      ; 1.806      ;
+; -0.475 ; key_val[4] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.874      ; 1.862      ;
+; -0.461 ; key_val[6] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.874      ; 1.848      ;
+; -0.453 ; key_val[7] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.685      ; 2.159      ;
+; -0.384 ; key_val[4] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.845      ; 1.700      ;
+; -0.368 ; key_val[5] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.873      ; 1.541      ;
+; -0.357 ; key_val[3] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.874      ; 1.744      ;
+; -0.345 ; key_val[2] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.874      ; 1.732      ;
+; -0.276 ; key_val[1] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.685      ; 1.982      ;
+; -0.266 ; key_val[3] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.845      ; 1.582      ;
+; -0.256 ; key_val[4] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.873      ; 1.429      ;
+; -0.242 ; key_val[5] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.685      ; 1.948      ;
+; -0.240 ; key_val[6] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.873      ; 1.413      ;
+; -0.141 ; key_val[6] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.685      ; 1.847      ;
+; -0.136 ; key_val[4] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.685      ; 1.842      ;
+; -0.056 ; key_val[6] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.845      ; 1.372      ;
+; -0.018 ; key_val[3] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.685      ; 1.724      ;
+; 0.133  ; key_val[2] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 1.685      ; 1.573      ;
+; 1.058  ; key_val[0] ; reset_cmd$latch    ; key_val[0]   ; key_val[0]  ; 0.500        ; 3.969      ; 1.597      ;
+; 1.449  ; key_val[0] ; direction[1]$latch ; key_val[0]   ; key_val[0]  ; 0.500        ; 3.972      ; 1.786      ;
+; 1.499  ; key_val[0] ; direction[4]$latch ; key_val[0]   ; key_val[0]  ; 0.500        ; 3.971      ; 1.522      ;
+; 1.540  ; key_val[0] ; direction[3]$latch ; key_val[0]   ; key_val[0]  ; 0.500        ; 3.943      ; 1.624      ;
+; 1.558  ; key_val[0] ; reset_cmd$latch    ; key_val[0]   ; key_val[0]  ; 1.000        ; 3.969      ; 1.597      ;
+; 1.819  ; key_val[0] ; direction[2]$latch ; key_val[0]   ; key_val[0]  ; 0.500        ; 3.783      ; 1.735      ;
+; 1.949  ; key_val[0] ; direction[1]$latch ; key_val[0]   ; key_val[0]  ; 1.000        ; 3.972      ; 1.786      ;
+; 1.999  ; key_val[0] ; direction[4]$latch ; key_val[0]   ; key_val[0]  ; 1.000        ; 3.971      ; 1.522      ;
+; 2.040  ; key_val[0] ; direction[3]$latch ; key_val[0]   ; key_val[0]  ; 1.000        ; 3.943      ; 1.624      ;
+; 2.319  ; key_val[0] ; direction[2]$latch ; key_val[0]   ; key_val[0]  ; 1.000        ; 3.783      ; 1.735      ;
++--------+------------+--------------------+--------------+-------------+--------------+------------+------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Slow Model Hold: 'key_val[0]'                                                                                  ;
++--------+------------+--------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node  ; To Node            ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------+--------------------+--------------+-------------+--------------+------------+------------+
+; -3.016 ; key_val[0] ; direction[4]$latch ; key_val[0]   ; key_val[0]  ; 0.000        ; 4.288      ; 1.522      ;
+; -2.939 ; key_val[0] ; reset_cmd$latch    ; key_val[0]   ; key_val[0]  ; 0.000        ; 4.286      ; 1.597      ;
+; -2.886 ; key_val[0] ; direction[3]$latch ; key_val[0]   ; key_val[0]  ; 0.000        ; 4.260      ; 1.624      ;
+; -2.753 ; key_val[0] ; direction[1]$latch ; key_val[0]   ; key_val[0]  ; 0.000        ; 4.289      ; 1.786      ;
+; -2.615 ; key_val[0] ; direction[2]$latch ; key_val[0]   ; key_val[0]  ; 0.000        ; 4.100      ; 1.735      ;
+; -2.516 ; key_val[0] ; direction[4]$latch ; key_val[0]   ; key_val[0]  ; -0.500       ; 4.288      ; 1.522      ;
+; -2.439 ; key_val[0] ; reset_cmd$latch    ; key_val[0]   ; key_val[0]  ; -0.500       ; 4.286      ; 1.597      ;
+; -2.386 ; key_val[0] ; direction[3]$latch ; key_val[0]   ; key_val[0]  ; -0.500       ; 4.260      ; 1.624      ;
+; -2.253 ; key_val[0] ; direction[1]$latch ; key_val[0]   ; key_val[0]  ; -0.500       ; 4.289      ; 1.786      ;
+; -2.115 ; key_val[0] ; direction[2]$latch ; key_val[0]   ; key_val[0]  ; -0.500       ; 4.100      ; 1.735      ;
+; -0.790 ; key_val[6] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.162      ; 1.372      ;
+; -0.777 ; key_val[6] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.190      ; 1.413      ;
+; -0.761 ; key_val[4] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.190      ; 1.429      ;
+; -0.649 ; key_val[5] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.190      ; 1.541      ;
+; -0.580 ; key_val[3] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.162      ; 1.582      ;
+; -0.506 ; key_val[3] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.190      ; 1.684      ;
+; -0.462 ; key_val[4] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.162      ; 1.700      ;
+; -0.459 ; key_val[2] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.191      ; 1.732      ;
+; -0.447 ; key_val[3] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.191      ; 1.744      ;
+; -0.435 ; key_val[7] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.190      ; 1.755      ;
+; -0.429 ; key_val[2] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.002      ; 1.573      ;
+; -0.356 ; key_val[5] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.162      ; 1.806      ;
+; -0.343 ; key_val[6] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.191      ; 1.848      ;
+; -0.329 ; key_val[4] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.191      ; 1.862      ;
+; -0.307 ; key_val[2] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.162      ; 1.855      ;
+; -0.306 ; key_val[6] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; -0.500       ; 2.188      ; 1.382      ;
+; -0.278 ; key_val[3] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.002      ; 1.724      ;
+; -0.266 ; key_val[1] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.190      ; 1.924      ;
+; -0.239 ; key_val[2] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.190      ; 1.951      ;
+; -0.223 ; key_val[5] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.191      ; 1.968      ;
+; -0.208 ; key_val[1] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.191      ; 1.983      ;
+; -0.160 ; key_val[4] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.002      ; 1.842      ;
+; -0.155 ; key_val[6] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.002      ; 1.847      ;
+; -0.145 ; key_val[7] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.162      ; 2.017      ;
+; -0.122 ; key_val[3] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; -0.500       ; 2.188      ; 1.566      ;
+; -0.054 ; key_val[5] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.002      ; 1.948      ;
+; -0.020 ; key_val[1] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.002      ; 1.982      ;
+; -0.018 ; key_val[1] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.162      ; 2.144      ;
+; -0.012 ; key_val[7] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.191      ; 2.179      ;
+; -0.004 ; key_val[4] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; -0.500       ; 2.188      ; 1.684      ;
+; 0.102  ; key_val[5] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; -0.500       ; 2.188      ; 1.790      ;
+; 0.157  ; key_val[7] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 2.002      ; 2.159      ;
+; 0.158  ; key_val[2] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; -0.500       ; 2.188      ; 1.846      ;
+; 0.313  ; key_val[7] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; -0.500       ; 2.188      ; 2.001      ;
+; 0.447  ; key_val[1] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; -0.500       ; 2.188      ; 2.135      ;
++--------+------------+--------------------+--------------+-------------+--------------+------------+------------+
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Slow Model Hold: 'ps2_clk'                                                                                ;
++-------+--------------+--------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node    ; To Node      ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+--------------+--------------+--------------+-------------+--------------+------------+------------+
+; 0.391 ; bit_count[0] ; bit_count[0] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; bit_count[2] ; bit_count[2] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; bit_count[3] ; bit_count[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; bit_count[1] ; bit_count[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; shift_reg[7] ; shift_reg[7] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; shift_reg[8] ; shift_reg[8] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; shift_reg[5] ; shift_reg[5] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; shift_reg[6] ; shift_reg[6] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; shift_reg[4] ; shift_reg[4] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; shift_reg[2] ; shift_reg[2] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; shift_reg[1] ; shift_reg[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; shift_reg[3] ; shift_reg[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.657      ;
+; 0.391 ; key_break    ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.657      ;
+; 0.812 ; bit_count[1] ; bit_count[2] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 1.078      ;
+; 0.929 ; bit_count[3] ; bit_count[0] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 1.195      ;
+; 0.929 ; bit_count[3] ; bit_count[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 1.195      ;
+; 0.949 ; bit_count[2] ; bit_count[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 1.215      ;
+; 0.979 ; bit_count[1] ; bit_count[0] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 1.245      ;
+; 1.069 ; bit_count[0] ; bit_count[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 1.335      ;
+; 1.070 ; bit_count[0] ; bit_count[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 1.336      ;
+; 1.076 ; shift_reg[1] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 1.341      ;
+; 1.078 ; bit_count[0] ; bit_count[2] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 1.344      ;
+; 1.112 ; bit_count[1] ; bit_count[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 1.378      ;
+; 1.207 ; shift_reg[7] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 1.473      ;
+; 1.340 ; shift_reg[8] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 1.606      ;
+; 1.425 ; shift_reg[4] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 1.691      ;
+; 1.441 ; shift_reg[5] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 1.122      ;
+; 1.444 ; shift_reg[3] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 1.125      ;
+; 1.459 ; shift_reg[5] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 1.725      ;
+; 1.479 ; bit_count[3] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.748      ;
+; 1.487 ; shift_reg[6] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 1.753      ;
+; 1.556 ; shift_reg[2] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 1.822      ;
+; 1.580 ; bit_count[2] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.849      ;
+; 1.598 ; bit_count[1] ; shift_reg[6] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.867      ;
+; 1.611 ; bit_count[1] ; shift_reg[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.880      ;
+; 1.613 ; bit_count[1] ; shift_reg[7] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.882      ;
+; 1.614 ; bit_count[1] ; shift_reg[5] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.883      ;
+; 1.615 ; bit_count[1] ; shift_reg[2] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.884      ;
+; 1.615 ; bit_count[0] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.884      ;
+; 1.616 ; bit_count[1] ; shift_reg[4] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.885      ;
+; 1.622 ; bit_count[1] ; shift_reg[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.891      ;
+; 1.632 ; bit_count[1] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.901      ;
+; 1.647 ; shift_reg[4] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 1.328      ;
+; 1.651 ; shift_reg[1] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 1.917      ;
+; 1.660 ; shift_reg[8] ; key_val[7]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 1.341      ;
+; 1.661 ; bit_count[1] ; shift_reg[8] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.930      ;
+; 1.663 ; shift_reg[6] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 1.344      ;
+; 1.691 ; shift_reg[2] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 1.372      ;
+; 1.694 ; shift_reg[3] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 1.960      ;
+; 1.756 ; bit_count[2] ; bit_count[0] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 2.022      ;
+; 1.759 ; bit_count[2] ; bit_count[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 2.025      ;
+; 1.816 ; bit_count[0] ; shift_reg[6] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.085      ;
+; 1.834 ; bit_count[0] ; shift_reg[2] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.103      ;
+; 1.837 ; bit_count[0] ; shift_reg[4] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.106      ;
+; 1.843 ; bit_count[0] ; shift_reg[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.112      ;
+; 1.848 ; bit_count[0] ; shift_reg[7] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.117      ;
+; 1.876 ; bit_count[0] ; shift_reg[5] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.145      ;
+; 1.883 ; bit_count[0] ; shift_reg[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.152      ;
+; 1.883 ; bit_count[0] ; shift_reg[8] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.152      ;
+; 1.890 ; shift_reg[7] ; key_val[6]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 1.571      ;
+; 1.905 ; shift_reg[7] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 2.170      ;
+; 2.038 ; shift_reg[8] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 2.303      ;
+; 2.072 ; bit_count[3] ; shift_reg[6] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.341      ;
+; 2.078 ; bit_count[3] ; shift_reg[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.347      ;
+; 2.080 ; bit_count[3] ; shift_reg[7] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.349      ;
+; 2.082 ; bit_count[3] ; shift_reg[5] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.351      ;
+; 2.083 ; bit_count[3] ; shift_reg[2] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.352      ;
+; 2.087 ; bit_count[3] ; shift_reg[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.356      ;
+; 2.096 ; bit_count[3] ; shift_reg[4] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.365      ;
+; 2.118 ; bit_count[2] ; shift_reg[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.387      ;
+; 2.124 ; bit_count[2] ; shift_reg[7] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.393      ;
+; 2.127 ; bit_count[2] ; shift_reg[5] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.396      ;
+; 2.128 ; bit_count[2] ; shift_reg[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.397      ;
+; 2.143 ; bit_count[2] ; shift_reg[4] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.412      ;
+; 2.157 ; shift_reg[5] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 2.422      ;
+; 2.164 ; bit_count[3] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.002      ; 2.432      ;
+; 2.167 ; bit_count[3] ; shift_reg[8] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.436      ;
+; 2.167 ; bit_count[2] ; shift_reg[8] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.436      ;
+; 2.185 ; shift_reg[6] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 2.450      ;
+; 2.216 ; shift_reg[4] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 2.481      ;
+; 2.262 ; key_break    ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 2.527      ;
+; 2.265 ; bit_count[2] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.002      ; 2.533      ;
+; 2.300 ; bit_count[0] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.002      ; 2.568      ;
+; 2.317 ; bit_count[1] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.002      ; 2.585      ;
+; 2.336 ; bit_count[2] ; shift_reg[6] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.605      ;
+; 2.346 ; bit_count[2] ; shift_reg[2] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 2.615      ;
+; 2.347 ; shift_reg[2] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 2.612      ;
+; 2.485 ; shift_reg[3] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 2.750      ;
+; 2.490 ; shift_reg[7] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 2.171      ;
+; 2.490 ; shift_reg[7] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 2.171      ;
+; 2.490 ; shift_reg[7] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 2.171      ;
+; 2.490 ; shift_reg[7] ; key_val[7]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 2.171      ;
+; 2.490 ; shift_reg[7] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 2.171      ;
+; 2.490 ; shift_reg[7] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 2.171      ;
+; 2.623 ; shift_reg[8] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 2.304      ;
+; 2.623 ; shift_reg[8] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 2.304      ;
+; 2.623 ; shift_reg[8] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 2.304      ;
+; 2.623 ; shift_reg[8] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 2.304      ;
+; 2.623 ; shift_reg[8] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 2.304      ;
+; 2.623 ; shift_reg[8] ; key_val[6]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.585     ; 2.304      ;
++-------+--------------+--------------+--------------+-------------+--------------+------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------+
+; Slow Model Minimum Pulse Width: 'ps2_clk'                                                                   ;
++--------+--------------+----------------+------------------+---------+------------+--------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock   ; Clock Edge ; Target                   ;
++--------+--------------+----------------+------------------+---------+------------+--------------------------+
+; -1.380 ; 1.000        ; 2.380          ; Port Rate        ; ps2_clk ; Rise       ; ps2_clk                  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; bit_count[0]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; bit_count[0]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; bit_count[1]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; bit_count[1]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; bit_count[2]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; bit_count[2]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; bit_count[3]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; bit_count[3]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_break                ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_break                ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_val[0]               ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_val[0]               ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_val[1]               ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_val[1]               ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_val[2]               ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_val[2]               ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_val[3]               ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_val[3]               ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_val[4]               ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_val[4]               ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_val[5]               ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_val[5]               ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_val[6]               ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_val[6]               ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_val[7]               ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_val[7]               ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; shift_reg[1]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; shift_reg[1]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; shift_reg[2]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; shift_reg[2]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; shift_reg[3]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; shift_reg[3]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; shift_reg[4]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; shift_reg[4]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; shift_reg[5]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; shift_reg[5]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; shift_reg[6]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; shift_reg[6]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; shift_reg[7]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; shift_reg[7]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; shift_reg[8]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; shift_reg[8]             ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; bit_count[0]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; bit_count[0]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; bit_count[1]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; bit_count[1]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; bit_count[2]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; bit_count[2]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; bit_count[3]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; bit_count[3]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_break|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_break|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_val[0]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_val[0]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_val[1]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_val[1]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_val[2]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_val[2]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_val[3]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_val[3]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_val[4]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_val[4]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_val[5]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_val[5]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_val[6]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_val[6]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_val[7]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_val[7]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; ps2_clk|combout          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; ps2_clk|combout          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; ps2_clk~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; ps2_clk~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; ps2_clk~clkctrl|outclk   ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; ps2_clk~clkctrl|outclk   ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; shift_reg[1]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; shift_reg[1]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; shift_reg[2]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; shift_reg[2]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; shift_reg[3]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; shift_reg[3]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; shift_reg[4]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; shift_reg[4]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; shift_reg[5]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; shift_reg[5]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; shift_reg[6]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; shift_reg[6]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; shift_reg[7]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; shift_reg[7]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; shift_reg[8]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; shift_reg[8]|clk         ;
++--------+--------------+----------------+------------------+---------+------------+--------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Slow Model Minimum Pulse Width: 'key_val[0]'                                                                   ;
++-------+--------------+----------------+------------------+------------+------------+---------------------------+
+; Slack ; Actual Width ; Required Width ; Type             ; Clock      ; Clock Edge ; Target                    ;
++-------+--------------+----------------+------------------+------------+------------+---------------------------+
+; 0.183 ; 0.183        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~4clkctrl|inclk[0] ;
+; 0.183 ; 0.183        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~4clkctrl|inclk[0] ;
+; 0.183 ; 0.183        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~4clkctrl|outclk   ;
+; 0.183 ; 0.183        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~4clkctrl|outclk   ;
+; 0.183 ; 0.183        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~4|combout         ;
+; 0.183 ; 0.183        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~4|combout         ;
+; 0.183 ; 0.183        ; 0.000          ; High Pulse Width ; key_val[0] ; Fall       ; direction[1]$latch        ;
+; 0.183 ; 0.183        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Fall       ; direction[1]$latch        ;
+; 0.183 ; 0.183        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; direction[1]$latch|dataa  ;
+; 0.183 ; 0.183        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; direction[1]$latch|dataa  ;
+; 0.183 ; 0.183        ; 0.000          ; High Pulse Width ; key_val[0] ; Fall       ; direction[2]$latch        ;
+; 0.183 ; 0.183        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Fall       ; direction[2]$latch        ;
+; 0.183 ; 0.183        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; direction[2]$latch|datac  ;
+; 0.183 ; 0.183        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; direction[2]$latch|datac  ;
+; 0.183 ; 0.183        ; 0.000          ; High Pulse Width ; key_val[0] ; Fall       ; direction[3]$latch        ;
+; 0.183 ; 0.183        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Fall       ; direction[3]$latch        ;
+; 0.183 ; 0.183        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; direction[3]$latch|datab  ;
+; 0.183 ; 0.183        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; direction[3]$latch|datab  ;
+; 0.183 ; 0.183        ; 0.000          ; High Pulse Width ; key_val[0] ; Fall       ; direction[4]$latch        ;
+; 0.183 ; 0.183        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Fall       ; direction[4]$latch        ;
+; 0.183 ; 0.183        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; direction[4]$latch|dataa  ;
+; 0.183 ; 0.183        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; direction[4]$latch|dataa  ;
+; 0.183 ; 0.183        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; reset_cmd$latch           ;
+; 0.183 ; 0.183        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; reset_cmd$latch           ;
+; 0.183 ; 0.183        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; reset_cmd$latch|datab     ;
+; 0.183 ; 0.183        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; reset_cmd$latch|datab     ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~2|combout         ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~2|combout         ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~2|datac           ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~2|datac           ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~3|combout         ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~3|combout         ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~3|datad           ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~3|datad           ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~4|datac           ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~4|datac           ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~4|datad           ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~4|datad           ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~5|combout         ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~5|combout         ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~5|datad           ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~5|datad           ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; key_val[0]|regout         ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; key_val[0]|regout         ;
++-------+--------------+----------------+------------------+------------+------------+---------------------------+
+
+
++-----------------------------------------------------------------------+
+; Setup Times                                                           ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; ps2_data  ; ps2_clk    ; 0.995 ; 0.995 ; Fall       ; ps2_clk         ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; ps2_data  ; ps2_clk    ; -0.753 ; -0.753 ; Fall       ; ps2_clk         ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++---------------------------------------------------------------------------+
+; Clock to Output Times                                                     ;
++---------------+------------+-------+-------+------------+-----------------+
+; Data Port     ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++---------------+------------+-------+-------+------------+-----------------+
+; reset_cmd     ; key_val[0] ; 7.857 ; 7.857 ; Rise       ; key_val[0]      ;
+; direction[*]  ; key_val[0] ; 8.100 ; 8.100 ; Fall       ; key_val[0]      ;
+;  direction[1] ; key_val[0] ; 7.875 ; 7.875 ; Fall       ; key_val[0]      ;
+;  direction[2] ; key_val[0] ; 7.729 ; 7.729 ; Fall       ; key_val[0]      ;
+;  direction[3] ; key_val[0] ; 7.836 ; 7.836 ; Fall       ; key_val[0]      ;
+;  direction[4] ; key_val[0] ; 8.100 ; 8.100 ; Fall       ; key_val[0]      ;
++---------------+------------+-------+-------+------------+-----------------+
+
+
++---------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                             ;
++---------------+------------+-------+-------+------------+-----------------+
+; Data Port     ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++---------------+------------+-------+-------+------------+-----------------+
+; reset_cmd     ; key_val[0] ; 7.540 ; 7.540 ; Rise       ; key_val[0]      ;
+; direction[*]  ; key_val[0] ; 7.412 ; 7.412 ; Fall       ; key_val[0]      ;
+;  direction[1] ; key_val[0] ; 7.558 ; 7.558 ; Fall       ; key_val[0]      ;
+;  direction[2] ; key_val[0] ; 7.412 ; 7.412 ; Fall       ; key_val[0]      ;
+;  direction[3] ; key_val[0] ; 7.519 ; 7.519 ; Fall       ; key_val[0]      ;
+;  direction[4] ; key_val[0] ; 7.783 ; 7.783 ; Fall       ; key_val[0]      ;
++---------------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------+
+; Fast Model Setup Summary            ;
++------------+--------+---------------+
+; Clock      ; Slack  ; End Point TNS ;
++------------+--------+---------------+
+; ps2_clk    ; -0.822 ; -6.890        ;
+; key_val[0] ; -0.453 ; -0.453        ;
++------------+--------+---------------+
+
+
++-------------------------------------+
+; Fast Model Hold Summary             ;
++------------+--------+---------------+
+; Clock      ; Slack  ; End Point TNS ;
++------------+--------+---------------+
+; key_val[0] ; -1.644 ; -7.795        ;
+; ps2_clk    ; 0.215  ; 0.000         ;
++------------+--------+---------------+
+
+
+-------------------------------
+; Fast Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Fast Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
++----------------------------------------+
+; Fast Model Minimum Pulse Width Summary ;
++------------+--------+------------------+
+; Clock      ; Slack  ; End Point TNS    ;
++------------+--------+------------------+
+; ps2_clk    ; -1.380 ; -22.380          ;
+; key_val[0] ; 0.363  ; 0.000            ;
++------------+--------+------------------+
+
+
++----------------------------------------------------------------------------------------------------------+
+; Fast Model Setup: 'ps2_clk'                                                                              ;
++--------+--------------+------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node    ; To Node    ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+--------------+------------+--------------+-------------+--------------+------------+------------+
+; -0.822 ; shift_reg[3] ; key_val[3] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.347      ;
+; -0.822 ; shift_reg[3] ; key_val[4] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.347      ;
+; -0.822 ; shift_reg[3] ; key_val[5] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.347      ;
+; -0.822 ; shift_reg[3] ; key_val[7] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.347      ;
+; -0.822 ; shift_reg[3] ; key_val[2] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.347      ;
+; -0.822 ; shift_reg[3] ; key_val[1] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.347      ;
+; -0.822 ; shift_reg[3] ; key_val[6] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.347      ;
+; -0.808 ; shift_reg[1] ; key_val[3] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.333      ;
+; -0.808 ; shift_reg[1] ; key_val[4] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.333      ;
+; -0.808 ; shift_reg[1] ; key_val[5] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.333      ;
+; -0.808 ; shift_reg[1] ; key_val[7] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.333      ;
+; -0.808 ; shift_reg[1] ; key_val[2] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.333      ;
+; -0.808 ; shift_reg[1] ; key_val[1] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.333      ;
+; -0.808 ; shift_reg[1] ; key_val[6] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.333      ;
+; -0.772 ; bit_count[1] ; key_val[3] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.300      ;
+; -0.772 ; bit_count[1] ; key_val[4] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.300      ;
+; -0.772 ; bit_count[1] ; key_val[5] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.300      ;
+; -0.772 ; bit_count[1] ; key_val[7] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.300      ;
+; -0.772 ; bit_count[1] ; key_val[2] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.300      ;
+; -0.772 ; bit_count[1] ; key_val[1] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.300      ;
+; -0.772 ; bit_count[1] ; key_val[6] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.300      ;
+; -0.756 ; bit_count[0] ; key_val[3] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.284      ;
+; -0.756 ; bit_count[0] ; key_val[4] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.284      ;
+; -0.756 ; bit_count[0] ; key_val[5] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.284      ;
+; -0.756 ; bit_count[0] ; key_val[7] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.284      ;
+; -0.756 ; bit_count[0] ; key_val[2] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.284      ;
+; -0.756 ; bit_count[0] ; key_val[1] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.284      ;
+; -0.756 ; bit_count[0] ; key_val[6] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.284      ;
+; -0.748 ; bit_count[2] ; key_val[3] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.276      ;
+; -0.748 ; bit_count[2] ; key_val[4] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.276      ;
+; -0.748 ; bit_count[2] ; key_val[5] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.276      ;
+; -0.748 ; bit_count[2] ; key_val[7] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.276      ;
+; -0.748 ; bit_count[2] ; key_val[2] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.276      ;
+; -0.748 ; bit_count[2] ; key_val[1] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.276      ;
+; -0.748 ; bit_count[2] ; key_val[6] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.276      ;
+; -0.737 ; shift_reg[2] ; key_val[3] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.262      ;
+; -0.737 ; shift_reg[2] ; key_val[4] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.262      ;
+; -0.737 ; shift_reg[2] ; key_val[5] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.262      ;
+; -0.737 ; shift_reg[2] ; key_val[7] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.262      ;
+; -0.737 ; shift_reg[2] ; key_val[2] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.262      ;
+; -0.737 ; shift_reg[2] ; key_val[1] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.262      ;
+; -0.737 ; shift_reg[2] ; key_val[6] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.262      ;
+; -0.730 ; key_break    ; key_val[3] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.255      ;
+; -0.730 ; key_break    ; key_val[4] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.255      ;
+; -0.730 ; key_break    ; key_val[5] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.255      ;
+; -0.730 ; key_break    ; key_val[7] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.255      ;
+; -0.730 ; key_break    ; key_val[2] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.255      ;
+; -0.730 ; key_break    ; key_val[1] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.255      ;
+; -0.730 ; key_break    ; key_val[6] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.255      ;
+; -0.703 ; bit_count[3] ; key_val[3] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.231      ;
+; -0.703 ; bit_count[3] ; key_val[4] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.231      ;
+; -0.703 ; bit_count[3] ; key_val[5] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.231      ;
+; -0.703 ; bit_count[3] ; key_val[7] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.231      ;
+; -0.703 ; bit_count[3] ; key_val[2] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.231      ;
+; -0.703 ; bit_count[3] ; key_val[1] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.231      ;
+; -0.703 ; bit_count[3] ; key_val[6] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.504     ; 1.231      ;
+; -0.690 ; shift_reg[6] ; key_val[3] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.215      ;
+; -0.690 ; shift_reg[6] ; key_val[4] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.215      ;
+; -0.690 ; shift_reg[6] ; key_val[5] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.215      ;
+; -0.690 ; shift_reg[6] ; key_val[7] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.215      ;
+; -0.690 ; shift_reg[6] ; key_val[2] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.215      ;
+; -0.690 ; shift_reg[6] ; key_val[1] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.215      ;
+; -0.690 ; shift_reg[6] ; key_val[6] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.215      ;
+; -0.686 ; shift_reg[4] ; key_val[3] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.211      ;
+; -0.686 ; shift_reg[4] ; key_val[4] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.211      ;
+; -0.686 ; shift_reg[4] ; key_val[5] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.211      ;
+; -0.686 ; shift_reg[4] ; key_val[7] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.211      ;
+; -0.686 ; shift_reg[4] ; key_val[2] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.211      ;
+; -0.686 ; shift_reg[4] ; key_val[1] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.211      ;
+; -0.686 ; shift_reg[4] ; key_val[6] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.211      ;
+; -0.678 ; shift_reg[5] ; key_val[3] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.203      ;
+; -0.678 ; shift_reg[5] ; key_val[4] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.203      ;
+; -0.678 ; shift_reg[5] ; key_val[5] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.203      ;
+; -0.678 ; shift_reg[5] ; key_val[7] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.203      ;
+; -0.678 ; shift_reg[5] ; key_val[2] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.203      ;
+; -0.678 ; shift_reg[5] ; key_val[1] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.203      ;
+; -0.678 ; shift_reg[5] ; key_val[6] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.203      ;
+; -0.630 ; shift_reg[8] ; key_val[3] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.155      ;
+; -0.630 ; shift_reg[8] ; key_val[4] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.155      ;
+; -0.630 ; shift_reg[8] ; key_val[5] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.155      ;
+; -0.630 ; shift_reg[8] ; key_val[7] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.155      ;
+; -0.630 ; shift_reg[8] ; key_val[2] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.155      ;
+; -0.630 ; shift_reg[8] ; key_val[1] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.155      ;
+; -0.630 ; shift_reg[8] ; key_val[6] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.155      ;
+; -0.554 ; shift_reg[7] ; key_val[3] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.079      ;
+; -0.554 ; shift_reg[7] ; key_val[4] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.079      ;
+; -0.554 ; shift_reg[7] ; key_val[5] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.079      ;
+; -0.554 ; shift_reg[7] ; key_val[7] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.079      ;
+; -0.554 ; shift_reg[7] ; key_val[2] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.079      ;
+; -0.554 ; shift_reg[7] ; key_val[1] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.079      ;
+; -0.554 ; shift_reg[7] ; key_val[6] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.507     ; 1.079      ;
+; -0.315 ; shift_reg[3] ; key_val[0] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.001     ; 1.346      ;
+; -0.301 ; shift_reg[1] ; key_val[0] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.001     ; 1.332      ;
+; -0.265 ; bit_count[1] ; key_val[0] ; ps2_clk      ; ps2_clk     ; 1.000        ; 0.002      ; 1.299      ;
+; -0.249 ; bit_count[0] ; key_val[0] ; ps2_clk      ; ps2_clk     ; 1.000        ; 0.002      ; 1.283      ;
+; -0.241 ; bit_count[2] ; key_val[0] ; ps2_clk      ; ps2_clk     ; 1.000        ; 0.002      ; 1.275      ;
+; -0.230 ; shift_reg[2] ; key_val[0] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.001     ; 1.261      ;
+; -0.223 ; key_break    ; key_val[0] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.001     ; 1.254      ;
+; -0.196 ; bit_count[3] ; key_val[0] ; ps2_clk      ; ps2_clk     ; 1.000        ; 0.002      ; 1.230      ;
+; -0.183 ; shift_reg[6] ; key_val[0] ; ps2_clk      ; ps2_clk     ; 1.000        ; -0.001     ; 1.214      ;
++--------+--------------+------------+--------------+-------------+--------------+------------+------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Fast Model Setup: 'key_val[0]'                                                                                 ;
++--------+------------+--------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node  ; To Node            ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------+--------------------+--------------+-------------+--------------+------------+------------+
+; -0.453 ; key_val[1] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; 0.500        ; 0.923      ; 0.992      ;
+; -0.379 ; key_val[7] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; 0.500        ; 0.923      ; 0.918      ;
+; -0.319 ; key_val[2] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; 0.500        ; 0.923      ; 0.858      ;
+; -0.299 ; key_val[5] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; 0.500        ; 0.923      ; 0.838      ;
+; -0.250 ; key_val[4] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; 0.500        ; 0.923      ; 0.789      ;
+; -0.183 ; key_val[3] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; 0.500        ; 0.923      ; 0.722      ;
+; -0.120 ; key_val[6] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; 0.500        ; 0.923      ; 0.659      ;
+; 0.266  ; key_val[1] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.927      ; 0.997      ;
+; 0.292  ; key_val[7] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.932      ; 0.997      ;
+; 0.321  ; key_val[2] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.932      ; 0.877      ;
+; 0.321  ; key_val[1] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.932      ; 0.877      ;
+; 0.334  ; key_val[7] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.927      ; 0.929      ;
+; 0.361  ; key_val[7] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.932      ; 0.837      ;
+; 0.372  ; key_val[5] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.932      ; 0.917      ;
+; 0.381  ; key_val[1] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.932      ; 0.908      ;
+; 0.400  ; key_val[2] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.927      ; 0.863      ;
+; 0.414  ; key_val[5] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.927      ; 0.849      ;
+; 0.421  ; key_val[4] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.932      ; 0.868      ;
+; 0.437  ; key_val[3] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.932      ; 0.761      ;
+; 0.437  ; key_val[6] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.932      ; 0.852      ;
+; 0.448  ; key_val[7] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.831      ; 0.983      ;
+; 0.463  ; key_val[4] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.927      ; 0.800      ;
+; 0.470  ; key_val[5] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.932      ; 0.728      ;
+; 0.480  ; key_val[2] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.932      ; 0.809      ;
+; 0.488  ; key_val[3] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.932      ; 0.801      ;
+; 0.523  ; key_val[1] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.831      ; 0.908      ;
+; 0.528  ; key_val[5] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.831      ; 0.903      ;
+; 0.530  ; key_val[3] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.927      ; 0.733      ;
+; 0.539  ; key_val[4] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.932      ; 0.659      ;
+; 0.544  ; key_val[6] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.932      ; 0.654      ;
+; 0.577  ; key_val[4] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.831      ; 0.854      ;
+; 0.579  ; key_val[6] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.831      ; 0.852      ;
+; 0.603  ; key_val[6] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.927      ; 0.660      ;
+; 0.644  ; key_val[3] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.831      ; 0.787      ;
+; 0.696  ; key_val[2] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 1.000        ; 0.831      ; 0.735      ;
+; 1.078  ; key_val[0] ; reset_cmd$latch    ; key_val[0]   ; key_val[0]  ; 0.500        ; 2.073      ; 0.752      ;
+; 1.244  ; key_val[0] ; direction[1]$latch ; key_val[0]   ; key_val[0]  ; 0.500        ; 2.082      ; 0.836      ;
+; 1.273  ; key_val[0] ; direction[4]$latch ; key_val[0]   ; key_val[0]  ; 0.500        ; 2.082      ; 0.716      ;
+; 1.286  ; key_val[0] ; direction[3]$latch ; key_val[0]   ; key_val[0]  ; 0.500        ; 2.077      ; 0.768      ;
+; 1.404  ; key_val[0] ; direction[2]$latch ; key_val[0]   ; key_val[0]  ; 0.500        ; 1.981      ; 0.818      ;
+; 1.578  ; key_val[0] ; reset_cmd$latch    ; key_val[0]   ; key_val[0]  ; 1.000        ; 2.073      ; 0.752      ;
+; 1.744  ; key_val[0] ; direction[1]$latch ; key_val[0]   ; key_val[0]  ; 1.000        ; 2.082      ; 0.836      ;
+; 1.773  ; key_val[0] ; direction[4]$latch ; key_val[0]   ; key_val[0]  ; 1.000        ; 2.082      ; 0.716      ;
+; 1.786  ; key_val[0] ; direction[3]$latch ; key_val[0]   ; key_val[0]  ; 1.000        ; 2.077      ; 0.768      ;
+; 1.904  ; key_val[0] ; direction[2]$latch ; key_val[0]   ; key_val[0]  ; 1.000        ; 1.981      ; 0.818      ;
++--------+------------+--------------------+--------------+-------------+--------------+------------+------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Fast Model Hold: 'key_val[0]'                                                                                  ;
++--------+------------+--------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node  ; To Node            ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------+--------------------+--------------+-------------+--------------+------------+------------+
+; -1.644 ; key_val[0] ; direction[4]$latch ; key_val[0]   ; key_val[0]  ; 0.000        ; 2.219      ; 0.716      ;
+; -1.599 ; key_val[0] ; reset_cmd$latch    ; key_val[0]   ; key_val[0]  ; 0.000        ; 2.210      ; 0.752      ;
+; -1.587 ; key_val[0] ; direction[3]$latch ; key_val[0]   ; key_val[0]  ; 0.000        ; 2.214      ; 0.768      ;
+; -1.524 ; key_val[0] ; direction[1]$latch ; key_val[0]   ; key_val[0]  ; 0.000        ; 2.219      ; 0.836      ;
+; -1.441 ; key_val[0] ; direction[2]$latch ; key_val[0]   ; key_val[0]  ; 0.000        ; 2.118      ; 0.818      ;
+; -1.144 ; key_val[0] ; direction[4]$latch ; key_val[0]   ; key_val[0]  ; -0.500       ; 2.219      ; 0.716      ;
+; -1.099 ; key_val[0] ; reset_cmd$latch    ; key_val[0]   ; key_val[0]  ; -0.500       ; 2.210      ; 0.752      ;
+; -1.087 ; key_val[0] ; direction[3]$latch ; key_val[0]   ; key_val[0]  ; -0.500       ; 2.214      ; 0.768      ;
+; -1.024 ; key_val[0] ; direction[1]$latch ; key_val[0]   ; key_val[0]  ; -0.500       ; 2.219      ; 0.836      ;
+; -0.941 ; key_val[0] ; direction[2]$latch ; key_val[0]   ; key_val[0]  ; -0.500       ; 2.118      ; 0.818      ;
+; -0.415 ; key_val[6] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.069      ; 0.654      ;
+; -0.410 ; key_val[4] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.069      ; 0.659      ;
+; -0.404 ; key_val[6] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.064      ; 0.660      ;
+; -0.341 ; key_val[5] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.069      ; 0.728      ;
+; -0.331 ; key_val[3] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.064      ; 0.733      ;
+; -0.308 ; key_val[3] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.069      ; 0.761      ;
+; -0.268 ; key_val[3] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.069      ; 0.801      ;
+; -0.264 ; key_val[4] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.064      ; 0.800      ;
+; -0.260 ; key_val[2] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.069      ; 0.809      ;
+; -0.233 ; key_val[2] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 0.968      ; 0.735      ;
+; -0.232 ; key_val[7] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.069      ; 0.837      ;
+; -0.217 ; key_val[6] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.069      ; 0.852      ;
+; -0.215 ; key_val[5] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.064      ; 0.849      ;
+; -0.201 ; key_val[2] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.064      ; 0.863      ;
+; -0.201 ; key_val[4] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.069      ; 0.868      ;
+; -0.192 ; key_val[2] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.069      ; 0.877      ;
+; -0.192 ; key_val[1] ; direction[4]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.069      ; 0.877      ;
+; -0.181 ; key_val[3] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 0.968      ; 0.787      ;
+; -0.161 ; key_val[1] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.069      ; 0.908      ;
+; -0.152 ; key_val[5] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.069      ; 0.917      ;
+; -0.135 ; key_val[7] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.064      ; 0.929      ;
+; -0.116 ; key_val[6] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 0.968      ; 0.852      ;
+; -0.114 ; key_val[4] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 0.968      ; 0.854      ;
+; -0.072 ; key_val[7] ; direction[1]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.069      ; 0.997      ;
+; -0.067 ; key_val[1] ; direction[3]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 1.064      ; 0.997      ;
+; -0.065 ; key_val[5] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 0.968      ; 0.903      ;
+; -0.060 ; key_val[1] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 0.968      ; 0.908      ;
+; 0.015  ; key_val[7] ; direction[2]$latch ; ps2_clk      ; key_val[0]  ; 0.000        ; 0.968      ; 0.983      ;
+; 0.099  ; key_val[6] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; -0.500       ; 1.060      ; 0.659      ;
+; 0.162  ; key_val[3] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; -0.500       ; 1.060      ; 0.722      ;
+; 0.229  ; key_val[4] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; -0.500       ; 1.060      ; 0.789      ;
+; 0.278  ; key_val[5] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; -0.500       ; 1.060      ; 0.838      ;
+; 0.298  ; key_val[2] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; -0.500       ; 1.060      ; 0.858      ;
+; 0.358  ; key_val[7] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; -0.500       ; 1.060      ; 0.918      ;
+; 0.432  ; key_val[1] ; reset_cmd$latch    ; ps2_clk      ; key_val[0]  ; -0.500       ; 1.060      ; 0.992      ;
++--------+------------+--------------------+--------------+-------------+--------------+------------+------------+
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Fast Model Hold: 'ps2_clk'                                                                                ;
++-------+--------------+--------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node    ; To Node      ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+--------------+--------------+--------------+-------------+--------------+------------+------------+
+; 0.215 ; bit_count[0] ; bit_count[0] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; bit_count[2] ; bit_count[2] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; bit_count[3] ; bit_count[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; bit_count[1] ; bit_count[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; shift_reg[7] ; shift_reg[7] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; shift_reg[8] ; shift_reg[8] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; shift_reg[5] ; shift_reg[5] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; shift_reg[6] ; shift_reg[6] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; shift_reg[4] ; shift_reg[4] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; shift_reg[2] ; shift_reg[2] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; shift_reg[1] ; shift_reg[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; shift_reg[3] ; shift_reg[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; key_break    ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.367      ;
+; 0.388 ; bit_count[1] ; bit_count[2] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.540      ;
+; 0.428 ; bit_count[2] ; bit_count[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.580      ;
+; 0.431 ; bit_count[3] ; bit_count[0] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.583      ;
+; 0.431 ; bit_count[3] ; bit_count[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.583      ;
+; 0.437 ; bit_count[1] ; bit_count[0] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.589      ;
+; 0.490 ; bit_count[0] ; bit_count[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.642      ;
+; 0.490 ; bit_count[0] ; bit_count[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.642      ;
+; 0.494 ; bit_count[0] ; bit_count[2] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.646      ;
+; 0.510 ; bit_count[1] ; bit_count[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.662      ;
+; 0.511 ; shift_reg[1] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 0.662      ;
+; 0.533 ; shift_reg[7] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.685      ;
+; 0.609 ; shift_reg[8] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.761      ;
+; 0.629 ; shift_reg[4] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.781      ;
+; 0.657 ; shift_reg[5] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.809      ;
+; 0.669 ; shift_reg[6] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.821      ;
+; 0.680 ; bit_count[3] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.835      ;
+; 0.680 ; shift_reg[2] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.832      ;
+; 0.719 ; bit_count[1] ; shift_reg[6] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.874      ;
+; 0.725 ; bit_count[2] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.880      ;
+; 0.726 ; bit_count[1] ; shift_reg[4] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.881      ;
+; 0.727 ; bit_count[1] ; shift_reg[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.882      ;
+; 0.728 ; bit_count[1] ; shift_reg[7] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.883      ;
+; 0.731 ; bit_count[1] ; shift_reg[5] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.886      ;
+; 0.733 ; bit_count[1] ; shift_reg[2] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.888      ;
+; 0.733 ; bit_count[1] ; shift_reg[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.888      ;
+; 0.733 ; bit_count[0] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.888      ;
+; 0.749 ; bit_count[1] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.904      ;
+; 0.751 ; shift_reg[1] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.903      ;
+; 0.756 ; bit_count[1] ; shift_reg[8] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.911      ;
+; 0.765 ; shift_reg[3] ; key_break    ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.917      ;
+; 0.786 ; bit_count[2] ; bit_count[0] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.938      ;
+; 0.787 ; bit_count[2] ; bit_count[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.000      ; 0.939      ;
+; 0.827 ; bit_count[0] ; shift_reg[6] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.982      ;
+; 0.837 ; bit_count[0] ; shift_reg[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.992      ;
+; 0.839 ; bit_count[0] ; shift_reg[7] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.994      ;
+; 0.839 ; bit_count[0] ; shift_reg[2] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.994      ;
+; 0.841 ; bit_count[0] ; shift_reg[5] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.996      ;
+; 0.842 ; bit_count[0] ; shift_reg[4] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.997      ;
+; 0.844 ; bit_count[0] ; shift_reg[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 0.999      ;
+; 0.867 ; bit_count[0] ; shift_reg[8] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.022      ;
+; 0.919 ; shift_reg[5] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 0.564      ;
+; 0.923 ; shift_reg[3] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 0.568      ;
+; 0.927 ; shift_reg[7] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 1.078      ;
+; 0.928 ; bit_count[2] ; shift_reg[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.083      ;
+; 0.937 ; bit_count[2] ; shift_reg[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.092      ;
+; 0.944 ; bit_count[3] ; shift_reg[6] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.099      ;
+; 0.947 ; bit_count[3] ; shift_reg[3] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.102      ;
+; 0.948 ; bit_count[3] ; shift_reg[7] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.103      ;
+; 0.953 ; bit_count[3] ; shift_reg[2] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.108      ;
+; 0.958 ; bit_count[3] ; shift_reg[5] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.113      ;
+; 0.959 ; bit_count[2] ; shift_reg[7] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.114      ;
+; 0.960 ; bit_count[3] ; shift_reg[1] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.115      ;
+; 0.960 ; bit_count[2] ; shift_reg[8] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.115      ;
+; 0.964 ; bit_count[3] ; shift_reg[4] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.119      ;
+; 0.965 ; bit_count[2] ; shift_reg[5] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.120      ;
+; 0.972 ; bit_count[2] ; shift_reg[4] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.127      ;
+; 0.983 ; bit_count[3] ; shift_reg[8] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.138      ;
+; 1.003 ; shift_reg[8] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 1.154      ;
+; 1.007 ; shift_reg[4] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 0.652      ;
+; 1.015 ; shift_reg[8] ; key_val[7]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 0.660      ;
+; 1.018 ; shift_reg[6] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 0.663      ;
+; 1.029 ; bit_count[2] ; shift_reg[2] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.184      ;
+; 1.031 ; shift_reg[2] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 0.676      ;
+; 1.046 ; bit_count[2] ; shift_reg[6] ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.003      ; 1.201      ;
+; 1.051 ; shift_reg[5] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 1.202      ;
+; 1.059 ; shift_reg[4] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 1.210      ;
+; 1.063 ; shift_reg[6] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 1.214      ;
+; 1.076 ; bit_count[3] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.002      ; 1.230      ;
+; 1.103 ; key_break    ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 1.254      ;
+; 1.110 ; shift_reg[2] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 1.261      ;
+; 1.116 ; shift_reg[7] ; key_val[6]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 0.761      ;
+; 1.121 ; bit_count[2] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.002      ; 1.275      ;
+; 1.129 ; bit_count[0] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.002      ; 1.283      ;
+; 1.145 ; bit_count[1] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; 0.002      ; 1.299      ;
+; 1.195 ; shift_reg[3] ; key_val[0]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.001     ; 1.346      ;
+; 1.434 ; shift_reg[7] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 1.079      ;
+; 1.434 ; shift_reg[7] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 1.079      ;
+; 1.434 ; shift_reg[7] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 1.079      ;
+; 1.434 ; shift_reg[7] ; key_val[7]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 1.079      ;
+; 1.434 ; shift_reg[7] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 1.079      ;
+; 1.434 ; shift_reg[7] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 1.079      ;
+; 1.510 ; shift_reg[8] ; key_val[3]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 1.155      ;
+; 1.510 ; shift_reg[8] ; key_val[4]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 1.155      ;
+; 1.510 ; shift_reg[8] ; key_val[5]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 1.155      ;
+; 1.510 ; shift_reg[8] ; key_val[2]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 1.155      ;
+; 1.510 ; shift_reg[8] ; key_val[1]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 1.155      ;
+; 1.510 ; shift_reg[8] ; key_val[6]   ; ps2_clk      ; ps2_clk     ; 0.000        ; -0.507     ; 1.155      ;
++-------+--------------+--------------+--------------+-------------+--------------+------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------+
+; Fast Model Minimum Pulse Width: 'ps2_clk'                                                                   ;
++--------+--------------+----------------+------------------+---------+------------+--------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock   ; Clock Edge ; Target                   ;
++--------+--------------+----------------+------------------+---------+------------+--------------------------+
+; -1.380 ; 1.000        ; 2.380          ; Port Rate        ; ps2_clk ; Rise       ; ps2_clk                  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; bit_count[0]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; bit_count[0]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; bit_count[1]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; bit_count[1]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; bit_count[2]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; bit_count[2]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; bit_count[3]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; bit_count[3]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_break                ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_break                ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_val[0]               ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_val[0]               ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_val[1]               ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_val[1]               ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_val[2]               ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_val[2]               ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_val[3]               ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_val[3]               ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_val[4]               ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_val[4]               ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_val[5]               ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_val[5]               ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_val[6]               ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_val[6]               ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; key_val[7]               ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; key_val[7]               ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; shift_reg[1]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; shift_reg[1]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; shift_reg[2]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; shift_reg[2]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; shift_reg[3]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; shift_reg[3]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; shift_reg[4]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; shift_reg[4]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; shift_reg[5]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; shift_reg[5]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; shift_reg[6]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; shift_reg[6]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; shift_reg[7]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; shift_reg[7]             ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; ps2_clk ; Fall       ; shift_reg[8]             ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; ps2_clk ; Fall       ; shift_reg[8]             ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; bit_count[0]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; bit_count[0]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; bit_count[1]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; bit_count[1]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; bit_count[2]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; bit_count[2]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; bit_count[3]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; bit_count[3]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_break|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_break|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_val[0]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_val[0]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_val[1]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_val[1]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_val[2]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_val[2]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_val[3]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_val[3]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_val[4]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_val[4]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_val[5]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_val[5]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_val[6]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_val[6]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; key_val[7]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; key_val[7]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; ps2_clk|combout          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; ps2_clk|combout          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; ps2_clk~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; ps2_clk~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; ps2_clk~clkctrl|outclk   ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; ps2_clk~clkctrl|outclk   ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; shift_reg[1]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; shift_reg[1]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; shift_reg[2]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; shift_reg[2]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; shift_reg[3]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; shift_reg[3]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; shift_reg[4]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; shift_reg[4]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; shift_reg[5]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; shift_reg[5]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; shift_reg[6]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; shift_reg[6]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; shift_reg[7]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; shift_reg[7]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; ps2_clk ; Rise       ; shift_reg[8]|clk         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; ps2_clk ; Rise       ; shift_reg[8]|clk         ;
++--------+--------------+----------------+------------------+---------+------------+--------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Fast Model Minimum Pulse Width: 'key_val[0]'                                                                   ;
++-------+--------------+----------------+------------------+------------+------------+---------------------------+
+; Slack ; Actual Width ; Required Width ; Type             ; Clock      ; Clock Edge ; Target                    ;
++-------+--------------+----------------+------------------+------------+------------+---------------------------+
+; 0.363 ; 0.363        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~4clkctrl|inclk[0] ;
+; 0.363 ; 0.363        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~4clkctrl|inclk[0] ;
+; 0.363 ; 0.363        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~4clkctrl|outclk   ;
+; 0.363 ; 0.363        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~4clkctrl|outclk   ;
+; 0.363 ; 0.363        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~4|combout         ;
+; 0.363 ; 0.363        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~4|combout         ;
+; 0.363 ; 0.363        ; 0.000          ; High Pulse Width ; key_val[0] ; Fall       ; direction[1]$latch        ;
+; 0.363 ; 0.363        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Fall       ; direction[1]$latch        ;
+; 0.363 ; 0.363        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; direction[1]$latch|dataa  ;
+; 0.363 ; 0.363        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; direction[1]$latch|dataa  ;
+; 0.363 ; 0.363        ; 0.000          ; High Pulse Width ; key_val[0] ; Fall       ; direction[2]$latch        ;
+; 0.363 ; 0.363        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Fall       ; direction[2]$latch        ;
+; 0.363 ; 0.363        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; direction[2]$latch|datac  ;
+; 0.363 ; 0.363        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; direction[2]$latch|datac  ;
+; 0.363 ; 0.363        ; 0.000          ; High Pulse Width ; key_val[0] ; Fall       ; direction[3]$latch        ;
+; 0.363 ; 0.363        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Fall       ; direction[3]$latch        ;
+; 0.363 ; 0.363        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; direction[3]$latch|datab  ;
+; 0.363 ; 0.363        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; direction[3]$latch|datab  ;
+; 0.363 ; 0.363        ; 0.000          ; High Pulse Width ; key_val[0] ; Fall       ; direction[4]$latch        ;
+; 0.363 ; 0.363        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Fall       ; direction[4]$latch        ;
+; 0.363 ; 0.363        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; direction[4]$latch|dataa  ;
+; 0.363 ; 0.363        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; direction[4]$latch|dataa  ;
+; 0.363 ; 0.363        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; reset_cmd$latch           ;
+; 0.363 ; 0.363        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; reset_cmd$latch           ;
+; 0.363 ; 0.363        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; reset_cmd$latch|datab     ;
+; 0.363 ; 0.363        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; reset_cmd$latch|datab     ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~2|combout         ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~2|combout         ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~2|datac           ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~2|datac           ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~3|combout         ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~3|combout         ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~3|datad           ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~3|datad           ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~4|datac           ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~4|datac           ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~4|datad           ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~4|datad           ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~5|combout         ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~5|combout         ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; WideOr1~5|datad           ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; WideOr1~5|datad           ;
+; 0.500 ; 0.500        ; 0.000          ; High Pulse Width ; key_val[0] ; Rise       ; key_val[0]|regout         ;
+; 0.500 ; 0.500        ; 0.000          ; Low Pulse Width  ; key_val[0] ; Rise       ; key_val[0]|regout         ;
++-------+--------------+----------------+------------------+------------+------------+---------------------------+
+
+
++-----------------------------------------------------------------------+
+; Setup Times                                                           ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; ps2_data  ; ps2_clk    ; 0.265 ; 0.265 ; Fall       ; ps2_clk         ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; ps2_data  ; ps2_clk    ; -0.136 ; -0.136 ; Fall       ; ps2_clk         ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++---------------------------------------------------------------------------+
+; Clock to Output Times                                                     ;
++---------------+------------+-------+-------+------------+-----------------+
+; Data Port     ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++---------------+------------+-------+-------+------------+-----------------+
+; reset_cmd     ; key_val[0] ; 4.051 ; 4.051 ; Rise       ; key_val[0]      ;
+; direction[*]  ; key_val[0] ; 4.165 ; 4.165 ; Fall       ; key_val[0]      ;
+;  direction[1] ; key_val[0] ; 4.068 ; 4.068 ; Fall       ; key_val[0]      ;
+;  direction[2] ; key_val[0] ; 3.997 ; 3.997 ; Fall       ; key_val[0]      ;
+;  direction[3] ; key_val[0] ; 4.057 ; 4.057 ; Fall       ; key_val[0]      ;
+;  direction[4] ; key_val[0] ; 4.165 ; 4.165 ; Fall       ; key_val[0]      ;
++---------------+------------+-------+-------+------------+-----------------+
+
+
++---------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                             ;
++---------------+------------+-------+-------+------------+-----------------+
+; Data Port     ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++---------------+------------+-------+-------+------------+-----------------+
+; reset_cmd     ; key_val[0] ; 3.914 ; 3.914 ; Rise       ; key_val[0]      ;
+; direction[*]  ; key_val[0] ; 3.860 ; 3.860 ; Fall       ; key_val[0]      ;
+;  direction[1] ; key_val[0] ; 3.931 ; 3.931 ; Fall       ; key_val[0]      ;
+;  direction[2] ; key_val[0] ; 3.860 ; 3.860 ; Fall       ; key_val[0]      ;
+;  direction[3] ; key_val[0] ; 3.920 ; 3.920 ; Fall       ; key_val[0]      ;
+;  direction[4] ; key_val[0] ; 4.028 ; 4.028 ; Fall       ; key_val[0]      ;
++---------------+------------+-------+-------+------------+-----------------+
+
+
++---------------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                             ;
++------------------+---------+---------+----------+---------+---------------------+
+; Clock            ; Setup   ; Hold    ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+---------+---------+----------+---------+---------------------+
+; Worst-case Slack ; -2.300  ; -3.016  ; N/A      ; N/A     ; -1.380              ;
+;  key_val[0]      ; -1.828  ; -3.016  ; N/A      ; N/A     ; 0.183               ;
+;  ps2_clk         ; -2.300  ; 0.215   ; N/A      ; N/A     ; -1.380              ;
+; Design-wide TNS  ; -37.372 ; -14.209 ; 0.0      ; 0.0     ; -22.38              ;
+;  key_val[0]      ; -4.679  ; -14.209 ; N/A      ; N/A     ; 0.000               ;
+;  ps2_clk         ; -32.693 ; 0.000   ; N/A      ; N/A     ; -22.380             ;
++------------------+---------+---------+----------+---------+---------------------+
+
+
++-----------------------------------------------------------------------+
+; Setup Times                                                           ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; ps2_data  ; ps2_clk    ; 0.995 ; 0.995 ; Fall       ; ps2_clk         ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; ps2_data  ; ps2_clk    ; -0.136 ; -0.136 ; Fall       ; ps2_clk         ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++---------------------------------------------------------------------------+
+; Clock to Output Times                                                     ;
++---------------+------------+-------+-------+------------+-----------------+
+; Data Port     ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++---------------+------------+-------+-------+------------+-----------------+
+; reset_cmd     ; key_val[0] ; 7.857 ; 7.857 ; Rise       ; key_val[0]      ;
+; direction[*]  ; key_val[0] ; 8.100 ; 8.100 ; Fall       ; key_val[0]      ;
+;  direction[1] ; key_val[0] ; 7.875 ; 7.875 ; Fall       ; key_val[0]      ;
+;  direction[2] ; key_val[0] ; 7.729 ; 7.729 ; Fall       ; key_val[0]      ;
+;  direction[3] ; key_val[0] ; 7.836 ; 7.836 ; Fall       ; key_val[0]      ;
+;  direction[4] ; key_val[0] ; 8.100 ; 8.100 ; Fall       ; key_val[0]      ;
++---------------+------------+-------+-------+------------+-----------------+
+
+
++---------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                             ;
++---------------+------------+-------+-------+------------+-----------------+
+; Data Port     ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++---------------+------------+-------+-------+------------+-----------------+
+; reset_cmd     ; key_val[0] ; 3.914 ; 3.914 ; Rise       ; key_val[0]      ;
+; direction[*]  ; key_val[0] ; 3.860 ; 3.860 ; Fall       ; key_val[0]      ;
+;  direction[1] ; key_val[0] ; 3.931 ; 3.931 ; Fall       ; key_val[0]      ;
+;  direction[2] ; key_val[0] ; 3.860 ; 3.860 ; Fall       ; key_val[0]      ;
+;  direction[3] ; key_val[0] ; 3.920 ; 3.920 ; Fall       ; key_val[0]      ;
+;  direction[4] ; key_val[0] ; 4.028 ; 4.028 ; Fall       ; key_val[0]      ;
++---------------+------------+-------+-------+------------+-----------------+
+
+
++---------------------------------------------------------------------+
+; Setup Transfers                                                     ;
++------------+------------+----------+----------+----------+----------+
+; From Clock ; To Clock   ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+------------+----------+----------+----------+----------+
+; key_val[0] ; key_val[0] ; 1        ; 1        ; 4        ; 4        ;
+; ps2_clk    ; key_val[0] ; 0        ; 7        ; 0        ; 28       ;
+; ps2_clk    ; ps2_clk    ; 0        ; 0        ; 0        ; 180      ;
++------------+------------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++---------------------------------------------------------------------+
+; Hold Transfers                                                      ;
++------------+------------+----------+----------+----------+----------+
+; From Clock ; To Clock   ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+------------+----------+----------+----------+----------+
+; key_val[0] ; key_val[0] ; 1        ; 1        ; 4        ; 4        ;
+; ps2_clk    ; key_val[0] ; 0        ; 7        ; 0        ; 28       ;
+; ps2_clk    ; ps2_clk    ; 0        ; 0        ; 0        ; 180      ;
++------------+------------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 1     ; 1    ;
+; Unconstrained Input Port Paths  ; 8     ; 8    ;
+; Unconstrained Output Ports      ; 5     ; 5    ;
+; Unconstrained Output Port Paths ; 5     ; 5    ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit TimeQuest Timing Analyzer
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Thu Dec 04 10:00:21 2025
+Info: Command: quartus_sta Snake_Top -c Snake_Top
+Info: qsta_default_script.tcl version: #1
+Warning (20028): Parallel compilation is not licensed and has been disabled
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Warning (335093): TimeQuest Timing Analyzer is analyzing 5 combinational loops as latches.
+Critical Warning (332012): Synopsys Design Constraints File file not found: 'Snake_Top.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332105): Deriving Clocks
+    Info (332105): create_clock -period 1.000 -name ps2_clk ps2_clk
+    Info (332105): create_clock -period 1.000 -name key_val[0] key_val[0]
+Info: Found TIMEQUEST_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow Model
+Critical Warning (332148): Timing requirements not met
+Info (332146): Worst-case setup slack is -2.300
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -2.300       -32.693 ps2_clk 
+    Info (332119):    -1.828        -4.679 key_val[0] 
+Info (332146): Worst-case hold slack is -3.016
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -3.016       -14.209 key_val[0] 
+    Info (332119):     0.391         0.000 ps2_clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -1.380
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.380       -22.380 ps2_clk 
+    Info (332119):     0.183         0.000 key_val[0] 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info: Analyzing Fast Model
+Critical Warning (332148): Timing requirements not met
+Info (332146): Worst-case setup slack is -0.822
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -0.822        -6.890 ps2_clk 
+    Info (332119):    -0.453        -0.453 key_val[0] 
+Info (332146): Worst-case hold slack is -1.644
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.644        -7.795 key_val[0] 
+    Info (332119):     0.215         0.000 ps2_clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -1.380
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.380       -22.380 ps2_clk 
+    Info (332119):     0.363         0.000 key_val[0] 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus II 64-Bit TimeQuest Timing Analyzer was successful. 0 errors, 5 warnings
+    Info: Peak virtual memory: 4542 megabytes
+    Info: Processing ended: Thu Dec 04 10:00:22 2025
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+
+
